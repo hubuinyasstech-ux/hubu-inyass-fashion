@@ -1,0 +1,280 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Fashion Gallery</title>
+
+    <!-- Tailwind CSS CDN -->
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+        }
+
+        .gallery-item img {
+            transition: 0.4s ease;
+        }
+
+        .gallery-item:hover img {
+            transform: scale(1.05);
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- Header -->
+    <header class="bg-purple-700 text-white py-6 shadow-lg sticky top-0 z-20">
+        <div class="max-w-7xl mx-auto px-4 flex justify-between items-center">
+            <h1 class="text-2xl font-bold tracking-widest">
+                HUBU-INYASS GALLERY
+            </h1>
+
+            <!-- Mobile Menu Button -->
+            <button id="menuBtn" class="md:hidden text-3xl">
+                ☰
+            </button>
+
+            <!-- Desktop Menu -->
+            <nav class="hidden md:flex gap-8 text-lg sticky top-0 z-10">
+                <a href="index.html" class="hover:text-pink-400">Home</a>
+                <a href="gallery.html" class="hover:text-pink-400">Collections</a>
+                <a href="collections.html" class="hover:text-pink-400">About</a>
+                <a href="contact.html" class="hover:text-pink-400">Contact</a>
+            </nav>
+        </div>
+
+        <!-- Mobile Menu -->
+        <div id="mobileMenu" class="hidden flex-col bg-black text-white px-6 py-4 md:hidden">
+            <a href="index.html" class="py-2 border-b border-gray-700">Home</a>
+            <a href="gallery.html" class="py-2 border-b border-gray-700">Collections</a>
+            <a href="about.html" class="py-2 border-b border-gray-700">About</a>
+            <a href="contact.html" class="py-2 border-b border-gray-700">Contact</a>
+        </div>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="relative h-[70vh] overflow-hidden">
+        <img id="heroImage" src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=1200"
+            class="w-full h-full object-cover transition-all duration-700" alt="Fashion" />
+
+        <div class="absolute inset-0 bg-black/50 flex items-center justify-center">
+            <div class="text-center text-white px-4">
+                <h2 class="text-4xl md:text-6xl font-bold mb-4">
+                    Modern Fashion Style
+                </h2>
+                <p class="text-lg md:text-xl">
+                    Discover trendy collections and stylish outfits.
+                </p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Gallery Section -->
+    <section class="max-w-7xl mx-auto px-4 py-16">
+
+        <div class="text-center mb-12">
+            <h2 class="text-4xl font-bold text-gray-800">
+                Fashion Collections
+            </h2>
+            <p class="text-gray-500 mt-3">
+                Hubu-inyass fashion collection
+            </p>
+        </div>
+
+        <!-- Gallery Grid -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+
+            <!-- Card 1 -->
+            <div class="gallery-item bg-white rounded-3xl overflow-hidden shadow-lg">
+                <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80&w=800"
+                    class="w-full h-96 object-cover" alt="" />
+
+                <div class="p-5">
+                    <h3 class="text-2xl font-bold text-gray-800">
+                        Street Fashion
+                    </h3>
+
+                    <p class="text-gray-500 mt-2">
+                        Stylish urban fashion trends for modern youth.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="gallery-item bg-white rounded-3xl overflow-hidden shadow-lg">
+                <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=800"
+                    class="w-full h-96 object-cover" alt="" />
+
+                <div class="p-5">
+                    <h3 class="text-2xl font-bold text-gray-800">
+                        Luxury Outfit
+                    </h3>
+
+                    <p class="text-gray-500 mt-2">
+                        Elegant fashion collections with premium styling.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="gallery-item bg-white rounded-3xl overflow-hidden shadow-lg">
+                <img src="https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=800"
+                    class="w-full h-96 object-cover" alt="" />
+
+                <div class="p-5">
+                    <h3 class="text-2xl font-bold text-gray-800">
+                        Casual Wear
+                    </h3>
+
+                    <p class="text-gray-500 mt-2">
+                        Comfortable and trendy casual fashion inspiration.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="gallery-item bg-white rounded-3xl overflow-hidden shadow-lg">
+                <img src="https://images.unsplash.com/photo-1495385794356-15371f348c31?q=80&w=800"
+                    class="w-full h-96 object-cover" alt="" />
+
+                <div class="p-5">
+                    <h3 class="text-2xl font-bold text-gray-800">
+                        Winter Style
+                    </h3>
+
+                    <p class="text-gray-500 mt-2">
+                        Warm and classy winter fashion designs.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Card 5 -->
+            <div class="gallery-item bg-white rounded-3xl overflow-hidden shadow-lg">
+                <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=800"
+                    class="w-full h-96 object-cover" alt="" />
+
+                <div class="p-5">
+                    <h3 class="text-2xl font-bold text-gray-800">
+                        Summer Collection
+                    </h3>
+
+                    <p class="text-gray-500 mt-2">
+                        Bright and colorful outfits for sunny days.
+                    </p>
+                </div>
+            </div>
+            <!-- Card 6 -->
+            <div class="gallery-item bg-white rounded-3xl overflow-hidden shadow-lg">
+                <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=800"
+                    class="w-full h-96 object-cover" alt="" />
+
+                <div class="p-5">
+                    <h3 class="text-2xl font-bold text-gray-800">
+                        Summer Collection
+                    </h3>
+
+                    <p class="text-gray-500 mt-2">
+                        Bright and colorful outfits for sunny days.
+                    </p>
+                </div>
+            </div>
+            <!-- Card 7 -->
+            <div class="gallery-item bg-white rounded-3xl overflow-hidden shadow-lg">
+                <img src="https://images.unsplash.com/photo-1524504388940-b1c1722653e1?q=80&w=800"
+                    class="w-full h-96 object-cover" alt="" />
+
+                <div class="p-5">
+                    <h3 class="text-2xl font-bold text-gray-800">
+                        Summer Collection
+                    </h3>
+
+                    <p class="text-gray-500 mt-2">
+                        Bright and colorful outfits for sunny days.
+                    </p>
+                </div>
+            </div>
+            <!-- Card 8 -->
+            <div class="gallery-item bg-white rounded-3xl overflow-hidden shadow-lg">
+                <img src="./image/modest-glamour-hero.avif" class="w-full h-96 object-cover" alt="" />
+
+                <div class="p-5">
+                    <h3 class="text-2xl font-bold text-gray-800">
+                        Summer Collection
+                    </h3>
+
+                    <p class="text-gray-500 mt-2">
+                        Bright and colorful outfits for sunny days.
+                    </p>
+                </div>
+            </div>
+            <!-- Card 9 -->
+            <div class="gallery-item bg-white rounded-3xl overflow-hidden shadow-lg">
+                <img src="./image/abaya.avif" class="w-full h-96 object-cover" alt="" />
+
+                <div class="p-5">
+                    <h3 class="text-2xl font-bold text-gray-800">
+                        Classic Fashion
+                    </h3>
+
+                    <p class="text-gray-500 mt-2">
+                        Timeless elegance and classy fashion styles.
+                    </p>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="bg-purple-700 text-white text-center py-6">
+        <p>
+            © 2026 Hubu-inyass tech. All Rights Reserved.
+        </p>
+    </footer>
+
+    <!-- JavaScript -->
+    <script>
+
+        // Mobile Menu Toggle
+        const menuBtn = document.getElementById("menuBtn");
+        const mobileMenu = document.getElementById("mobileMenu");
+
+        menuBtn.addEventListener("click", () => {
+            mobileMenu.classList.toggle("hidden");
+            mobileMenu.classList.toggle("flex");
+        });
+
+
+        // Hero Image Slider
+        const heroImage = document.getElementById("heroImage");
+
+        const images = [
+            "https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80&w=1200",
+
+            "https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80&w=1200",
+
+            "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?q=80&w=1200"
+        ];
+
+        let current = 0;
+
+        setInterval(() => {
+            current++;
+
+            if (current >= images.length) {
+                current = 0;
+            }
+
+            heroImage.src = images[current];
+
+        }, 3000);
+
+    </script>
+
+</body>
+
+</html>
