@@ -1,0 +1,345 @@
+﻿<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title">Hubu-inyass Fashion</title>
+
+    <script src="https://unpkg.com/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css" />
+    <link rel="icon" type="image/x-icon" href="https://img.icons8.com/ios/250/000000/user-female.png" />
+    <style>
+        body {
+            font-family: Georgia, serif;
+            overflow-x: hidden;
+        }
+
+        .hero-bg {
+            background: linear-gradient(to right, #4c1d95, #7c3aed, #d8b4fe);
+        }
+
+        a {
+            color: inherit;
+            text-decoration: none;
+            transition: color 0.25s ease, text-decoration 0.25s ease;
+        }
+
+        a:hover {
+            color: #7c3aed;
+            text-decoration: none;
+        }
+
+        .collection-card:hover img {
+            transform: scale(1.05);
+        }
+
+        .collection-card img {
+            transition: 0.4s ease;
+        }
+
+        .hero-image {
+            animation: fadeIn 2s ease-in-out;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+                transform: translateY(20px);
+            }
+
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+    </style>
+</head>
+
+<body class="bg-gray-100">
+
+    <!-- NAVBAR -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+
+        <nav class="max-w-7xl mx-auto px-6 py-4 flex items-center justify-between">
+
+            <!-- Logo -->
+
+            <h1 class="text-2xl font-bold text-purple-800">Hubu-Inyass Fashion</h1>
+
+            <!-- Desktop Menu -->
+            <ul class="hidden md:flex items-center gap-8 font-semibold text-gray-700">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#collections">Collections</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <!-- Contact -->
+            <div class="hidden lg:flex items-center gap-6">
+                <p class="font-semibold text-gray-700">
+                    <i class="fa-solid fa-phone text-purple-700"></i>
+                    +234 9069321068
+                </p>
+
+                <button class="bg-purple-700 hover:bg-purple-800 text-white px-5 py-2 rounded-lg shadow-md transition">
+                    Contact Us
+                </button>
+            </div>
+
+            <!-- Mobile Menu Button -->
+            <button id="menu-btn" class="md:hidden text-2xl text-purple-700">
+                <i class="fa-solid fa-bars"></i>
+            </button>
+        </nav>
+        <!-- Mobile Menu -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white px-6 pb-5 space-y-4 shadow-lg">
+
+            <a href="#" class="block text-purple-700 font-semibold">Home</a>
+            <a href="#" class="block">collection</a>
+            <a href="#" class="block">About</a>
+            <a href="#" class="block">contact</a>
+
+            <p class="pt-2 text-gray-700">
+                <i class="fa-solid fa-phone text-purple-700"></i>
+                +234 8106733094
+            </p>
+
+            <button class="w-full bg-purple-200 text-white py-2 rounded-lg">
+                Contact Us
+            </button>
+        </div>
+    </header>
+
+    <!-- HERO SECTION -->
+    <section class="hero-bg text-white relative overflow-visible">
+        <div class="max-w-7xl mx-auto px-4 sm:px-6 py-12 sm:py-16 md:py-24">
+
+            <div class="grid gap-10 items-center md:grid-cols-2">
+
+                <!-- TEXT -->
+                <div class="text-center md:text-left mx-auto md:mx-0 max-w-2xl">
+                    <h2 class="text-4xl sm:text-5xl md:text-6xl font-bold leading-tight mb-6">
+                        Elevate Your <br />
+                        Modest Style
+                    </h2>
+
+                    <p class="text-base sm:text-lg mb-8 text-gray-100">
+                        Elegant & Stylish Modest Outfits for Women.
+                    </p>
+
+                    <button
+                        class="bg-purple-700 hover:bg-purple-900 px-7 py-3 rounded-lg shadow-lg font-semibold transition inline-flex mx-auto md:mx-0">
+                        View Services
+                    </button>
+                </div>
+
+                <!-- IMAGE -->
+                <div class="relative flex justify-center md:justify-end">
+
+                    <div
+                        class="relative w-full max-w-lg h-72 sm:h-80 md:h-[32rem] bg-purple-700 rounded-[2rem] shadow-2xl overflow-hidden">
+                        <img src="./image/modest-glamour-hero.avif" alt="Modest fashion hero"
+                            class="absolute inset-0 w-full h-full object-cover hero-image" />
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SERVICES SECTION -->
+    <section class="max-w-7xl mx-auto px-6 pt-32 pb-16">
+        <!-- SERVICES -->
+        <section class="max-w-7xl mx-auto px-6 py-16">
+
+            <h2 class="text-4xl font-bold text-purple-800 mb-3">
+                Our Services
+            </h2>
+
+            <p class="text-gray-600 mb-10">
+                We offer a range of modest fashion services for Male ;& Female.
+            </p>
+
+            <!-- Service Cards -->
+            <div class="grid grid-cols-2 md:grid-cols-3 lg:grid-cols-6 gap-5">
+
+                <!-- Card -->
+                <div class="bg-white rounded-2xl shadow-md p-5 text-center hover:shadow-xl transition">
+                    <div
+                        class="w-20 h-20 mx-auto rounded-full bg-purple-200 flex items-center justify-center text-4xl text-purple-700 mb-4">
+                        <i class="fa-solid fa-user"></i>
+                    </div>
+                    <h3 class="font-semibold">Sewing of Hijab</h3>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-md p-5 text-center hover:shadow-xl transition">
+                    <div
+                        class="w-20 h-20 mx-auto rounded-full bg-purple-200 flex items-center justify-center text-4xl text-purple-700 mb-4">
+                        <i class="fa-solid fa-shirt"></i>
+                    </div>
+                    <h3 class="font-semibold">Two Piece Sets</h3>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-md p-5 text-center hover:shadow-xl transition">
+                    <div
+                        class="w-20 h-20 mx-auto rounded-full bg-purple-200 flex items-center justify-center text-4xl text-purple-700 mb-4">
+                        <i class="fa-solid fa-person-dress"></i>
+                    </div>
+                    <h3 class="font-semibold">Jilbab</h3>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-md p-5 text-center hover:shadow-xl transition">
+                    <div
+                        class="w-20 h-20 mx-auto rounded-full bg-pink-200 flex items-center justify-center text-4xl text-pink-700 mb-4">
+                        <i class="fa-solid fa-vest"></i>
+                    </div>
+                    <h3 class="font-semibold">Abaya</h3>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-md p-5 text-center hover:shadow-xl transition">
+                    <div
+                        class="w-20 h-20 mx-auto rounded-full bg-purple-200 flex items-center justify-center text-4xl text-purple-700 mb-4">
+                        <i class="fa-solid fa-shirt"></i>
+                    </div>
+                    <h3 class="font-semibold">Maxi Gown</h3>
+                </div>
+
+                <div class="bg-white rounded-2xl shadow-md p-5 text-center hover:shadow-xl transition">
+                    <div
+                        class="w-20 h-20 mx-auto rounded-full bg-pink-200 flex items-center justify-center text-4xl text-pink-700 mb-4">
+                        <i class="fa-solid fa-shirt"></i>
+                    </div>
+                    <h3 class="font-semibold">Modest Wears</h3>
+                </div>
+
+            </div>
+        </section>
+
+        <!-- COLLECTIONS -->
+        <section class="max-w-7xl mx-auto px-6 pb-20">
+
+            <h2 class="text-4xl font-bold text-purple-800 mb-3">
+                Latest Collections
+            </h2>
+
+            <p class="text-gray-600 mb-10">
+                Explore our beautiful range of modest outfits.
+            </p>
+
+            <!-- Gallery -->
+            <div class="grid sm:grid-cols-2 lg:grid-cols-4 gap-4">
+
+                <!-- Item -->
+                <div class="collection-card overflow-hidden rounded-2xl shadow-lg bg-white">
+                    <img src="https://images.unsplash.com/photo-1521572163474-6864f9cf17ab?q=80;&w=900;&auto=format;&fit=crop"
+                        class="w-full h-80 object-cover" alt="" />
+                </div>
+
+                <div class="collection-card overflow-hidden rounded-2xl shadow-lg bg-white">
+                    <img src="https://images.unsplash.com/photo-1496747611176-843222e1e57c?q=80;&w=900;&auto=format;&fit=crop"
+                        class="w-full h-80 object-cover" alt="" />
+                </div>
+
+                <div class="collection-card overflow-hidden rounded-2xl shadow-lg bg-white">
+                    <img src="https://images.unsplash.com/photo-1483985988355-763728e1935b?q=80;&w=900;&auto=format;&fit=crop"
+                        class="w-full h-80 object-cover" alt="" />
+                </div>
+
+                <div class="collection-card overflow-hidden rounded-2xl shadow-lg bg-white">
+                    <img src="https://images.unsplash.com/photo-1529139574466-a303027c1d8b?q=80;&w=900;&auto=format;&fit=crop"
+                        class="w-full h-80 object-cover" alt="" />
+                </div>
+
+            </div>
+
+            <!-- Button -->
+            <div class="text-center mt-10">
+                <button class="bg-purple-700 hover:bg-purple-900 text-white px-8 py-3 rounded-lg shadow-lg transition">
+                    <a href="gallery.html" cla>View Gallery</a>
+                    <i class="fa-solid fa-arrow-right ml-2"></i>
+                </button>
+            </div>
+
+        </section>
+
+        <!-- FOOTER -->
+        <footer class="bg-gradient-to-r from-purple-900 to-purple-700 text-white">
+
+            <div class="max-w-7xl mx-auto px-6 py-10">
+
+                <div class="grid md:grid-cols-4 gap-8">
+
+                    <!-- Links -->
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4">Quick Links</h3>
+                        <ul class="space-y-2 text-gray-200">
+                            <li><a href="#home">Home</a></li>
+                            <li><a href="#collections">Collections</a></li>
+                            <li><a href="#about">About</a></li>
+                            <li><a href="#contact">Contact</a></li>
+                        </ul>
+
+                    </div>
+
+                    <!-- Social -->
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4">Follow Us</h3>
+
+                        <div class="flex gap-4 text-2xl">
+                            <i class="fa-brands fa-instagram hover:text-pink-300 cursor-pointer"></i>
+                            <i class="fa-brands fa-facebook hover:text-blue-300 cursor-pointer"></i>
+                            <i class="fa-brands fa-whatsapp hover:text-green-300 cursor-pointer"></i>
+                        </div>
+                    </div>
+
+                    <!-- Contact -->
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4">Contact Us</h3>
+
+                        <p class="mb-2">
+                            <i class="fa-solid fa-phone"></i>
+                            +234 9069 321 068
+                        </p>
+
+                        <p>
+                            <i class="fa-solid fa-envelope"></i>
+                            info@hubu-inyass.com
+                        </p>
+                    </div>
+
+                    <!-- Address -->
+                    <div>
+                        <h3 class="text-2xl font-bold mb-4">Visit Us</h3>
+
+                        <p class="leading-7 text-gray-200">
+                            Fesojaye Community, <br />
+                            Al-Bir Estate, Owode Osogbo,
+                            <br>Osun State, Nigeria
+                        </p>
+                    </div>
+
+                </div>
+            </div>
+
+            <!-- Bottom -->
+            <div class="border-t border-purple-400 mt-2 pt-4 pb-4 text-center text-gray-200">
+                © 2026 Hubu-inyasstech.<br /> All rights reserved.
+            </div>
+        </footer>
+
+        <!-- JAVASCRIPT -->
+        <script>
+            const menuBtn = document.getElementById("menu-btn");
+            const mobileMenu = document.getElementById("mobile-menu");
+
+            menuBtn.addEventListener("click", () => {
+                mobileMenu.classList.toggle("hidden");
+            });
+        </script>
+
+</body>
+
+</html>
